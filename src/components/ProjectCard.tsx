@@ -103,7 +103,12 @@ export function ProjectCard({ project, matchedRepo }: ProjectCardProps) {
                   {node}
                 </span>
                 {index < project.architectureNodes.length - 1 && (
-                  <span className="text-slate-600 text-xs font-mono">→</span>
+                  <span
+                    className="text-blue-400/80 text-xs font-mono inline-block animate-flow-arrow"
+                    style={{ animationDelay: `${index * 220}ms` }}
+                  >
+                    →
+                  </span>
                 )}
               </div>
             ))}

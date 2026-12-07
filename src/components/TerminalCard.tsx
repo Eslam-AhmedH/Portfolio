@@ -9,7 +9,7 @@ export function TerminalCard({ repoCount }: TerminalCardProps) {
   const [activeTab, setActiveTab] = useState<'profile' | 'architecture'>('profile');
 
   return (
-    <div className="relative group">
+    <div className="relative group animate-float-slow">
       {/* Ambient glow */}
       <div className="absolute -inset-1 rounded-2xl bg-gradient-to-tr from-blue-600/25 via-indigo-500/20 to-cyan-400/20 blur-2xl opacity-75 group-hover:opacity-100 transition-opacity duration-500" />
 
